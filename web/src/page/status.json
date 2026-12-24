@@ -75,11 +75,10 @@
  "notProven": [
   "France has only 13 hidden official files, Belgium 12 and Poland 17. The broken examples there are mostly made by our grader. So the result for these countries is weaker than for Germany.",
   "Poland's file checks follow the ministry's documents, but nobody has compared them with KSeF itself.",
-  "Use on Windows and on the old .NET Framework."
+  "On Windows only a small program was run, with .NET Framework 4.8. It reads, writes and checks invoices, and all 13 checks passed. The full tests run on Linux."
  ],
  "next": [
-  "Move the code to its own repository.",
-  "Test on Windows with the old .NET Framework, on GitHub."
+  "Make the first release. Only the owner can do that."
  ],
  "officialColumn": {
   "files": 555,

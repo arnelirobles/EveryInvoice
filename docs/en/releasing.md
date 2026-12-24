@@ -28,6 +28,10 @@ to nuget.org. No password or key for nuget.org is stored on GitHub.
 
 ### On GitHub
 
+Do this when you are ready to show the code. Before the first release, make the repository public: **Settings**, **General**,
+**Change repository visibility**. The packages link to this repository, and nobody else can open it while it is private.
+Everybody can then read all files and the whole history.
+
 1. Open the repository and click **Settings**.
 2. Go to **Actions**, **General**, **Workflow permissions**.
 3. Tick **Allow GitHub Actions to create and approve pull requests**, and save. The weekly job needs this for rule updates. It

@@ -7,7 +7,8 @@
     <RepositoryUrl>https://github.com/arnelirobles/EveryInvoice</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <Deterministic>true</Deterministic>
-    <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true'">true</ContinuousIntegrationBuild>
+    <!-- For the packages only. It hides the real folder in file names, and tests use them to find their files. -->
+    <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true' And $(MSBuildProjectDirectory.StartsWith('$(MSBuildThisFileDirectory)src'))">true</ContinuousIntegrationBuild>
     <PackageOutputPath>$(MSBuildThisFileDirectory)artifacts/packages</PackageOutputPath>
   </PropertyGroup>
 </Project>

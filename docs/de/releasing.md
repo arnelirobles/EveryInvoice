@@ -28,6 +28,10 @@ die Pakete und schickt sie an nuget.org. Auf GitHub ist dafür kein Kennwort und
 
 ### Auf GitHub
 
+Tun Sie das, wenn Sie den Code zeigen möchten. Machen Sie das Repository vor der ersten Veröffentlichung öffentlich:
+**Settings**, **General**, **Change repository visibility**. Die Pakete verweisen auf dieses Repository, und solange es
+privat ist, kann es sonst niemand öffnen. Danach kann jeder alle Dateien und den ganzen Verlauf lesen.
+
 1. Das Repository öffnen und auf **Settings** klicken.
 2. Zu **Actions**, **General**, **Workflow permissions** gehen.
 3. **Allow GitHub Actions to create and approve pull requests** ankreuzen und speichern. Die wöchentliche Aufgabe braucht das für
