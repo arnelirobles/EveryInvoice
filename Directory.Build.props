@@ -4,7 +4,7 @@
     <Version>0.1.0-preview.1</Version>
     <Authors>BaryoDev</Authors>
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
-    <RepositoryUrl>https://github.com/BaryoDev/Talaan</RepositoryUrl>
+    <RepositoryUrl>https://github.com/arnelirobles/EveryInvoice</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <Deterministic>true</Deterministic>
     <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true'">true</ContinuousIntegrationBuild>

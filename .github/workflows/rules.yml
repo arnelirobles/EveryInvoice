@@ -22,7 +22,7 @@ jobs:
   look:
     name: Look for newer rules
     # Forks do not need this.
-    if: github.repository == 'BaryoDev/Talaan'
+    if: github.repository == 'arnelirobles/EveryInvoice'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

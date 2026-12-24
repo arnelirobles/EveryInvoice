@@ -1,8 +1,6 @@
 # EveryInvoice (working name): architecture and contracts
 
-A free .NET library that reads, writes and checks electronic invoices. Everything lives under
-`einvoice/`, separate from the Talaan spreadsheet package, so it can move to its own repository.
-Nothing here may be referenced from `src/Talaan`, and nothing outside `einvoice/` is changed.
+A free .NET library that reads, writes and checks electronic invoices.
 
 ## Packages
 
@@ -120,8 +118,7 @@ to `<dir>/<pdf file name>.xml`.
 ## Hostile input
 
 Invoices come from strangers. No DTDs, no external entities, no network access while validating,
-depth and size limits, no stack overflow on deep nesting, regex timeouts. `tests/Talaan.Tests/
-XlsxSecurityTests.cs` shows the house style for testing this.
+depth and size limits, no stack overflow on deep nesting, regex timeouts.
 
 `InvoiceChecker.Check` never throws for bad content: the reason is in `CheckResult.Error`. Reading a PDF is
 paid from a budget that grows with its size, so every kind of small file that causes much work is stopped by

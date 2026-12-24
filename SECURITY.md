@@ -3,7 +3,7 @@
 ## Reporting
 
 Please do not open a public issue. Use
-[GitHub's private vulnerability reporting](https://github.com/BaryoDev/Talaan/security/advisories/new).
+[GitHub's private vulnerability reporting](https://github.com/arnelirobles/EveryInvoice/security/advisories/new).
 Expect an answer within a few days. This is a small project, so please allow time for a fix before you
 publish details.
 

@@ -3,3 +3,9 @@ obj/
 artifacts/
 rules-cache/
 TestResults/
+*.user
+.vs/
+.idea/
+.DS_Store
+[Dd]ebug/
+[Rr]elease/

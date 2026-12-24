@@ -28,4 +28,4 @@ For ZUGFeRD and Factur-X, use `new InvoiceChecker(GermanRules.Current, FacturXRu
 A passed check means that the listed rules were run and none of them failed. It is not a statement about
 tax or legal compliance.
 
-Guides in English and German: https://github.com/BaryoDev/Talaan/tree/master/einvoice
+Guides in English and German: https://github.com/arnelirobles/EveryInvoice

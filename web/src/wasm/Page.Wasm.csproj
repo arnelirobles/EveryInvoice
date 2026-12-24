@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk.WebAssembly">
-  <!-- Built by ../../build.sh from a copy of einvoice/src, never in place. Interpreted runtime:
+  <!-- Built by ../../build.sh from a copy of src, never in place. Interpreted runtime:
        needs no wasm-tools workload. -->
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>

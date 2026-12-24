@@ -1,6 +1,6 @@
 #!/bin/bash
 # Builds this program with ZUGFeRD-csharp 18.0.1 and, with one changed line, with our package. Both must write the same xml.
-# Needs the packages in artifacts/packages: dotnet pack -c Release einvoice/src/EveryInvoice.Pdf (and src/EveryInvoice).
+# Needs the packages in artifacts/packages: dotnet pack -c Release src/EveryInvoice.Pdf (and src/EveryInvoice).
 set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"
 root="$(cd "$here/../../.." && pwd)"

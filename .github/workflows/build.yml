@@ -2,9 +2,6 @@ name: Build
 
 # Tests and packs the library. When you publish a release on GitHub, it also sends the packages to
 # nuget.org, after all tests. The set-up and the steps are in docs/en/releasing.md.
-#
-# This file does nothing while the library is a folder of another repository: GitHub reads only the
-# workflows at the root. eng/new-repository.sh makes the repository in which it runs.
 
 on:
   pull_request:
@@ -159,7 +156,7 @@ jobs:
     name: Publish to NuGet
     needs: [test, pack, windows]
     # The variable is the switch: nothing is published before nuget.org is set up.
-    if: github.event_name == 'release' && vars.PUBLISH_TO_NUGET == 'true' && github.repository == 'BaryoDev/Talaan'
+    if: github.event_name == 'release' && vars.PUBLISH_TO_NUGET == 'true' && github.repository == 'arnelirobles/EveryInvoice'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
