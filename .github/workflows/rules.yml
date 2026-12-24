@@ -46,8 +46,9 @@ jobs:
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: rules-by-hand
+          name: by-hand
           path: result
+          if-no-files-found: error
           retention-days: 7
 
   update:
@@ -111,8 +112,14 @@ jobs:
 
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
+          name: by-hand
+          path: ${{ runner.temp }}/results/by-hand
+
+      # One folder per set. If there is only one set, this action puts its files into the path itself.
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
           pattern: rules-*
-          path: ${{ runner.temp }}/results
+          path: ${{ runner.temp }}/results/sets
 
       - name: Open or update pull requests and the issue
         env:

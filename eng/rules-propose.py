@@ -84,9 +84,10 @@ def main():
     base = gh("api", REPOSITORY, "--jq", ".default_branch").strip()
     if git("branch", "--show-current") != base:
         sys.exit(f"::error::Start this workflow from the branch {base}.")
-    issue = (results / "rules-by-hand/by-hand.md").read_text(encoding="utf-8")
+    issue = (results / "by-hand/by-hand.md").read_text(encoding="utf-8")
     broken = False
-    for file in sorted(results.glob("*/result.json")):
+    # With only one set, its files are in the folder "sets" itself.
+    for file in sorted(results.glob("sets/**/result.json")):
         result = json.loads(file.read_text(encoding="utf-8"))
         if result["id"] not in SETS or not re.fullmatch(r"[0-9a-f.-]{0,40}", result["version"]) or result["state"] not in ("passed", "failed", "by-hand"):
             sys.exit(f"{file}: not a result of rules-update.py")
