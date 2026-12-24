@@ -1,8 +1,7 @@
 {
  "questions": [],
  "later": [
-  "Set up nuget.org once, so that GitHub may release there. The guide docs/en/releasing.md in the repository shows each step.",
-  "Make the first release on GitHub. Nothing gets to nuget.org before that."
+  "When a pull request with new official rules arrives, read its test result and merge it."
  ],
  "decided": [
   "The name is {{NAME}}.",

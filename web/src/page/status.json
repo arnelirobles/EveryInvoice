@@ -70,7 +70,7 @@
   "Check German invoices: XRechnung in both formats (CII and UBL), credit notes, ZUGFeRD and Factur-X, also inside a PDF.",
   "Check, read and write Polish FA(3) invoices.",
   "Check French and Belgian invoices with the command line tool, after you get the rule files from their publisher.",
-  "Replace ZUGFeRD-csharp by changing one line."
+  "Replace ZUGFeRD-csharp by changing one line. The packages are on nuget.org as a preview."
  ],
  "notProven": [
   "France has only 13 hidden official files, Belgium 12 and Poland 17. The broken examples there are mostly made by our grader. So the result for these countries is weaker than for Germany.",
@@ -78,7 +78,8 @@
   "On Windows only a small program was run, with .NET Framework 4.8. It reads, writes and checks invoices, and all 13 checks passed. The full tests run on Linux."
  ],
  "next": [
-  "Make the first release. Only the owner can do that."
+  "Collect reports from people who try the preview.",
+  "Release version 0.1.0 without \"preview\" when the reports are good."
  ],
  "officialColumn": {
   "files": 555,

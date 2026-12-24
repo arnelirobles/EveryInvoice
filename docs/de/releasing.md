@@ -64,9 +64,6 @@ eng/set-version.sh 0.2.0
 
 Eine Version auf nuget.org lässt sich nicht ersetzen oder löschen, nur verbergen. Ist etwas falsch, hilft eine neue Version.
 
-Nach dem ersten Release den Hinweis entfernen, dass die Pakete noch nicht auf nuget.org liegen. Er steht in `README.md`,
-`README.de.md`, `docs/en/getting-started.md` und `docs/de/getting-started.md`.
-
 ## Wenn etwas nicht klappt
 
 | Was zu sehen ist | Was zu tun ist |

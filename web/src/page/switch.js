@@ -52,7 +52,7 @@
       el("div", {}, el("h3", {}, "After"), el("pre", {}, '<PackageReference Include="{{NAME}}" Version="0.1.0-preview.1" />'))),
     el("p", {}, "Your code stays as it is, including ", el("code", {}, "using s2industries.ZUGFeRD;"), ". For PDF files, change ",
       el("code", {}, "ZUGFeRD.PDF-csharp"), " to ", el("code", {}, "{{NAME}}.Pdf"), " in the same way."),
-    el("p", {}, "The package is not on nuget.org yet. The Progress section says when it is."),
+    el("p", {}, "The package is on nuget.org as a preview."),
     el("div", { className: "make" },
       el("div", {}, el("h3", {}, "Try it: build an invoice"), el("p", { className: "quiet" }, "The library builds this XML here, in your browser. The contact, tax and bank details are made up."), form),
       el("div", {}, el("h3", {}, "The XML it writes"), output)));

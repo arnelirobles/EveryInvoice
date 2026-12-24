@@ -12,8 +12,7 @@ Sie hat zwei Aufgaben, die sich auch einzeln nutzen lassen.
 - **Prüfen.** EveryInvoice führt die amtlichen Regeldateien unverändert in .NET aus. Dafür sind weder Java
   noch eine Netzverbindung nötig. Gemeldet werden die amtlichen Regelnummern und Texte.
 
-EveryInvoice ist eine frühe Vorschau. Die Pakete liegen noch nicht auf nuget.org. Bis dahin lassen sie sich
-mit `dotnet pack` bauen; der Ordner `artifacts/packages` dient dann als Paketquelle.
+EveryInvoice ist eine frühe Vorschau. Die Pakete liegen auf [nuget.org](https://www.nuget.org/packages/EveryInvoice).
 
 ## Umstieg mit einer Zeile
 

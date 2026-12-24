@@ -12,8 +12,7 @@ It does two jobs. You can use either one alone.
 - **Check.** EveryInvoice runs the official rule files, unchanged, in .NET. It needs no Java and no network,
   and it reports the official rule numbers and texts.
 
-EveryInvoice is an early preview. The packages are not on nuget.org yet. Until they are, build them with
-`dotnet pack` and use the folder `artifacts/packages` as a package source.
+EveryInvoice is an early preview. The packages are on [nuget.org](https://www.nuget.org/packages/EveryInvoice).
 
 ## Switch with one line
 
