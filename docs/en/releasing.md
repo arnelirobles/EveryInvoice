@@ -22,7 +22,7 @@ to nuget.org. No password or key for nuget.org is stored on GitHub.
 | Workflow File | `build.yml`, without a folder |
 | Environment | leave it empty |
 
-4. If the page asks for the scope, allow new packages and new versions.
+4. If the page asks for the scope, allow new packages and new versions. If it asks for a pattern, type `EveryInvoice*`.
 5. If the page says that the policy is active for 7 days only, make the first release within that time. After that it stays
    active. You can start the 7 days again on the same page.
 

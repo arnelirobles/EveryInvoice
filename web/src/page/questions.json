@@ -1,13 +1,12 @@
 {
  "questions": [],
  "later": [
-  "Decide when the repository becomes public. Now only you can see it.",
   "Set up nuget.org once, so that GitHub may release there. The guide docs/en/releasing.md in the repository shows each step.",
   "Make the first release on GitHub. Nothing gets to nuget.org before that."
  ],
  "decided": [
   "The name is {{NAME}}.",
-  "The code has its own repository: github.com/arnelirobles/EveryInvoice.",
+  "The code has its own public repository: github.com/arnelirobles/EveryInvoice.",
   "GitHub sends the packages to nuget.org when you make a release.",
   "A scheduled check opens a pull request when official rules change. You read the test result and merge."
  ]

@@ -22,7 +22,8 @@ die Pakete und schickt sie an nuget.org. Auf GitHub ist dafür kein Kennwort und
 | Workflow File | `build.yml`, ohne Ordner |
 | Environment | leer lassen |
 
-4. Fragt die Seite nach dem Umfang (scope), neue Pakete und neue Versionen erlauben.
+4. Fragt die Seite nach dem Umfang (scope), neue Pakete und neue Versionen erlauben. Fragt sie nach einem Muster
+   (pattern), `EveryInvoice*` eintragen.
 5. Meldet die Seite, dass die Richtlinie nur 7 Tage aktiv ist, das erste Release in dieser Zeit anlegen. Danach bleibt sie
    aktiv. Die 7 Tage lassen sich auf derselben Seite neu starten.
 
